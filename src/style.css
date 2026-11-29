@@ -2,9 +2,8 @@
 
 @theme {
   --color-ink: #1c1410;
-  --color-paper: #fef5ee;
-  --color-sidebar: #e9993a;
-  --color-gold: #c4a15a;
+  --color-paper: #f6f5f2;
+  --color-accent: #f26b18;
   --font-sans: "Noto Sans SC", "Inter", "WenQuanYi Micro Hei", "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
@@ -13,7 +12,7 @@ body,
 #app {
   min-height: 100%;
   margin: 0;
-  background: #fef5ee;
+  background: #f6f5f2;
   color: #1c1410;
   font-family: var(--font-sans);
 }
@@ -23,7 +22,7 @@ body {
 }
 
 ::selection {
-  background: #e9993a;
+  background: #f26b18;
   color: #1c1410;
 }
 

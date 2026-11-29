@@ -26,7 +26,7 @@ export default function Home() {
         {lead && (
           <Link
             to={`/read/${lead.id}`}
-            className="group relative block min-h-[440px] overflow-hidden bg-[#efe6dc] lg:h-[560px]"
+            className="group relative block min-h-[440px] overflow-hidden bg-paper lg:h-[560px]"
           >
             <img
               src={pourOver}
@@ -94,7 +94,7 @@ export default function Home() {
 function StoryRow({ item }: { item: KawenArticle }) {
   return (
     <Link to={`/read/${item.id}`} className="block py-5 hover:opacity-70">
-      <div className="text-[13px] leading-none tracking-[0.08em] text-gold">{articleNumber(item.id)}</div>
+      <div className="text-[13px] leading-none tracking-[0.08em] text-accent">{articleNumber(item.id)}</div>
       <h3 className="mt-3 text-balance text-[20px] font-bold leading-snug">{item.title}</h3>
       <p className="mt-2 text-[13px] text-ink/65">
         {item.source} · {formatWhen(item.publishedAt)}

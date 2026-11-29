@@ -17,7 +17,7 @@ export const pageFrame = 'px-5 py-8 sm:px-8 lg:px-14 lg:py-12'
 
 function navClass(active: boolean) {
   return active
-    ? 'font-semibold underline decoration-ink underline-offset-[7px]'
+    ? 'font-semibold underline decoration-accent decoration-2 underline-offset-[7px]'
     : 'font-medium hover:opacity-60'
 }
 
@@ -42,7 +42,9 @@ export default function Layout({ children }: { children: ReactNode }) {
 
   return (
     <div className="min-h-screen bg-paper text-ink">
-      <header className="sticky top-0 z-40 flex items-center justify-between bg-sidebar px-5 py-4 lg:hidden">
+      <div className="pointer-events-none fixed inset-y-0 left-0 z-50 w-[9px] bg-accent" aria-hidden="true" />
+
+      <header className="sticky top-0 z-40 flex items-center justify-between border-b border-ink/10 bg-paper px-5 py-4 lg:hidden">
         <Link to="/" className="text-[28px] font-bold leading-none tracking-tight">
           秋怡
         </Link>
@@ -58,7 +60,7 @@ export default function Layout({ children }: { children: ReactNode }) {
       </header>
 
       {open && (
-        <div id="mobile-nav" className="border-t border-ink/20 bg-sidebar px-5 py-6 lg:hidden">
+        <div id="mobile-nav" className="border-b border-ink/10 bg-paper px-5 py-6 lg:hidden">
           <nav className="flex flex-col gap-4 text-lg">
             {navItems.map((item) => (
               <Link key={item.path} to={item.path} className={navClass(isActive(item.path, location.pathname))}>
@@ -66,7 +68,7 @@ export default function Layout({ children }: { children: ReactNode }) {
               </Link>
             ))}
           </nav>
-          <div className="my-5 h-px bg-ink" />
+          <div className="my-5 h-px bg-ink/20" />
           <Link to="/" className="block">
             <div className="text-lg font-bold leading-none">01 咖闻</div>
             <div className="mt-2 text-sm">个人项目</div>
@@ -74,7 +76,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         </div>
       )}
 
-      <aside className="fixed inset-y-0 left-0 z-30 hidden w-[260px] flex-col bg-sidebar px-8 pb-8 pt-10 text-ink lg:flex">
+      <aside className="fixed inset-y-0 left-0 z-30 hidden w-[260px] flex-col bg-paper px-8 pb-8 pt-10 text-ink lg:flex">
         <div>
           <Link to="/" className="block text-[40px] font-bold leading-none tracking-tight">
             秋怡

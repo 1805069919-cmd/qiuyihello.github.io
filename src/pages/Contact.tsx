@@ -11,7 +11,7 @@ export default function Contact() {
       </p>
 
       <a href={github} className="mt-12 block max-w-xl border-t border-ink/20 py-6 hover:opacity-70">
-        <div className="text-[13px] tracking-[0.08em] text-gold">01</div>
+        <div className="text-[13px] tracking-[0.08em] text-accent">01</div>
         <div className="mt-3 text-[28px] font-bold leading-none">GitHub</div>
         <div className="mt-3 text-[15px] underline underline-offset-4">{github}</div>
       </a>
