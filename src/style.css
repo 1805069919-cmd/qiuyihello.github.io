@@ -1,102 +1,43 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary-container: #39ff14;
-  --color-secondary-container: #00eefc;
-  --color-on-surface: #e5e2e1;
-  --color-on-surface-variant: #baccb0;
-  --color-surface-container-lowest: #0e0e0e;
-  --color-surface-container-low: #1c1b1b;
-  --color-surface-container-highest: #353534;
-  --color-outline: #85967c;
-  --color-outline-variant: #3c4b35;
-  --font-headline: "Space Grotesk", sans-serif;
-  --font-body: "Space Grotesk", sans-serif;
-  --radius-DEFAULT: 0px;
-  --radius-lg: 0px;
-  --radius-xl: 0px;
-}
-
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
+  --color-ink: #1c1410;
+  --color-paper: #fef5ee;
+  --color-sidebar: #e9993a;
+  --color-gold: #c4a15a;
+  --font-sans: "Noto Sans SC", "Inter", "WenQuanYi Micro Hei", "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
 html,
 body,
 #app {
-  width: 100%;
-  min-height: 100vh;
+  min-height: 100%;
   margin: 0;
-  background-color: #000000;
-  color: var(--color-on-surface);
-  font-family: var(--font-body);
+  background: #fef5ee;
+  color: #1c1410;
+  font-family: var(--font-sans);
 }
 
 body {
   overflow-x: hidden;
 }
 
-.scanlines {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(
-    to bottom,
-    rgba(18, 16, 16, 0) 50%,
-    rgba(0, 0, 0, 0.08) 50%
-  );
-  background-size: 100% 4px;
-  z-index: 100;
-  pointer-events: none;
+::selection {
+  background: #e9993a;
+  color: #1c1410;
 }
 
-.flicker {
-  animation: flicker 0.15s infinite;
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
 }
 
-@keyframes flicker {
-  0% { opacity: 0.97; }
-  100% { opacity: 1; }
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #1c1410;
+  outline-offset: 3px;
 }
 
-.gradient-text {
-  background: linear-gradient(90deg, #87CEFA 0%, #39ff14 55%, #00eefc 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.neon-glow-primary {
-  box-shadow: 0 0 20px rgba(135, 206, 250, 0.2);
-}
-
-.cursor-terminal {
-  cursor: crosshair;
-}
-
-.material-symbols-outlined {
-  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-}
-
-.text-outline {
-  color: rgba(229, 226, 225, 0.45);
-}
-
-.wireframe-grid {
-  background-image:
-    linear-gradient(rgba(135, 206, 250, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(135, 206, 250, 0.06) 1px, transparent 1px);
-  background-size: 48px 48px;
-}
-
-.wireframe-box {
-  position: relative;
-}
-
-@keyframes scan {
-  from { transform: translateY(-100%); }
-  to { transform: translateY(1000%); }
+img {
+  max-width: 100%;
 }

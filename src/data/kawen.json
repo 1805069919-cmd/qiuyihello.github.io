@@ -1,0 +1,694 @@
+{
+  "meta": {
+    "sourceUrl": "http://60.205.251.199:3000/all",
+    "projectUrl": "http://60.205.251.199:3000/",
+    "fetchedAt": "2026-11-29T15:55:00.000Z",
+    "freshness": "2026-11-19T17:29:37.389Z",
+    "total": 864,
+    "page": 1,
+    "pageCount": 22,
+    "shown": 40
+  },
+  "featuredIds": [
+    "czvgfcakhr9t5632x2fzbk2gy",
+    "be40d12liffe004tq9otlslz4",
+    "qv56lya498i5mo7614p19gd2b"
+  ],
+  "articles": [
+    {
+      "id": "gbmp1smaw2452hn7ymzl0tz7o",
+      "title": "百胜中国18.89亿购入上海豫园一栋楼；百果园“月亮综合店”拟全国复制；库迪咖啡全球管理总部苏州启用",
+      "summary": "百胜中国旗下百胜咨询（上海）以含税合同总价18.89亿元购入上海黄浦区方浜中路280号大豫园二期金豫商厦及商业，总建筑面积19898平方米，预计2027年交付，用作公司总部加旗舰店。百果园首家“月亮综合店”在深圳福华路创始门店升级亮相，面积约150平方米，整合果咖、水果烘焙等六大业态，未来将启动全国复制推广。库迪咖啡全球管理总部大楼11月18日在苏州高新区启用，共21层、总建筑面积4万平方米。",
+      "reason": null,
+      "source": "红餐网",
+      "publishedAt": "2026-11-19T01:13:52.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态",
+        "饮品研发"
+      ],
+      "score": 22,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/gbmp1smaw2452hn7ymzl0tz7o"
+    },
+    {
+      "id": "r0u16w84x46fb7z3oiaysto7m",
+      "title": "镁伽科技完成近2亿美元新一轮融资",
+      "summary": "镁伽科技宣布完成近2亿美元新一轮融资，阿曼投资局（OIA）参与本轮投资，亚投资本、Granite Asia、创新工场等老股东持续加注，招银国际、苏创投、三江招商集团等机构跟投。截至目前，镁伽累计融资约6亿美元，其中C轮融资近3亿美元。",
+      "reason": null,
+      "source": "界面新闻",
+      "publishedAt": "2026-11-19T01:18:03.000Z",
+      "category": null,
+      "categoryLabel": null,
+      "tags": [
+        "其他"
+      ],
+      "score": 22,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/r0u16w84x46fb7z3oiaysto7m"
+    },
+    {
+      "id": "glv6np35xdy4q98bxtkszz9hd",
+      "title": "英国就反毁林尽职调查法规启动公众咨询，咖啡在监管范围内",
+      "summary": "英国政府于2026年11月11日启动反毁林尽职调查法规的公众咨询，咨询持续至2027年1月17日，政府希望2027年完成立法，但义务生效日期尚未确定。咖啡（含速溶咖啡）在监管范围内，适用对象为上一财年全球营业额超过100万英镑、在英国商业活动中使用相关产品的企业，进口商、烘焙商和零售商都可能受影响。",
+      "reason": "英国拟以土地使用合法性而非零毁林为门槛，巴西咖啡出口商可据此判断自身供应链需准备哪些地理与尽职调查数据。",
+      "source": "Cecafé",
+      "publishedAt": "2026-11-19T00:59:46.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态",
+        "巴西"
+      ],
+      "score": 60,
+      "selected": true,
+      "href": "http://60.205.251.199:3000/items/glv6np35xdy4q98bxtkszz9hd"
+    },
+    {
+      "id": "dg7moohpigmvimeylbyzacs06",
+      "title": "乌干达咖啡产业多元化的商业逻辑",
+      "summary": "乌干达咖啡产量与出口近年持续增长，但气候波动正威胁这一势头。NKG 旗下 Ibero Uganda 的 Eddy Nkanagu 认为，对乌干达小农而言，在咖啡之外种植大蕉、木薯、玉米及发展畜牧、养蜂等多元化经营已从机会变为必需，可全年补充现金流并增强农场抗灾能力。近期干旱及可能持续至 2027 年的 Super El Niño 已导致减产。",
+      "reason": null,
+      "source": "Global Coffee Report",
+      "publishedAt": "2026-11-18T20:58:22.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态",
+        "观点/访谈",
+        "埃塞俄比亚"
+      ],
+      "score": 38,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/dg7moohpigmvimeylbyzacs06"
+    },
+    {
+      "id": "qzx466oja0f3fblol7d84ec0g",
+      "title": "Auntie Anne's 在英国启动特许经营扩张，目标门店网络翻倍",
+      "summary": "美国椒盐卷饼与咖啡连锁品牌 Auntie Anne's 在英国和爱尔兰启动新一轮特许经营招募，计划通过新加盟伙伴、新区域和新店型实现2030年门店网络翻倍的目标。该品牌1988年创立于宾夕法尼亚州，目前在全球25个市场运营超过2,100家门店，选址集中于高客流购物中心、交通枢纽和大学校园。",
+      "reason": null,
+      "source": "World Coffee Portal",
+      "publishedAt": "2026-11-18T05:35:00.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态"
+      ],
+      "score": 22,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/qzx466oja0f3fblol7d84ec0g"
+    },
+    {
+      "id": "pugqfnvzqj4daruvl62bptf79",
+      "title": "Qargo Coffee 将直营门店置于新增长战略核心，目标2036年达500家门店",
+      "summary": "美国咖啡连锁 Qargo Coffee 正加大对直营门店网络的投资，以强化对不断扩张的门店的运营控制。这家总部位于佛罗里达州的品牌设定了到2036年达到500家门店的长期目标，并以自有资金投入实现这一扩张。",
+      "reason": null,
+      "source": "World Coffee Portal",
+      "publishedAt": "2026-11-18T12:34:40.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态"
+      ],
+      "score": 38,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/pugqfnvzqj4daruvl62bptf79"
+    },
+    {
+      "id": "hqjb7iir9xfuof3r2s334qk3f",
+      "title": "日本 Komeda's Coffee 进军泰国，开启东南亚扩张",
+      "summary": "名古屋咖啡连锁 Komeda's Coffee 在曼谷 Exchange One 商业办公综合体开出泰国首店，面积 2,100 平方英尺，是其东南亚扩张的第一站。门店采用全服务模式，由店员点单并送餐到桌，Komeda's 希望以此在泰国快节奏的品牌咖啡市场中形成差异。",
+      "reason": null,
+      "source": "World Coffee Portal",
+      "publishedAt": "2026-11-18T14:47:05.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态"
+      ],
+      "score": 38,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/hqjb7iir9xfuof3r2s334qk3f"
+    },
+    {
+      "id": "xvlx325horlnsa2ekvrl33xdd",
+      "title": "本周热门：Popeyes 新品三明治致敬《侠盗猎车手 VI》",
+      "summary": "Popeyes 推出了一款致敬《侠盗猎车手 VI》的新品三明治，成为本周读者关注度最高的故事之一。",
+      "reason": null,
+      "source": "Nation's Restaurant News",
+      "publishedAt": "2026-11-18T19:58:36.000Z",
+      "category": null,
+      "categoryLabel": null,
+      "tags": [
+        "其他"
+      ],
+      "score": 3,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/xvlx325horlnsa2ekvrl33xdd"
+    },
+    {
+      "id": "am4oxxch4dlbxjqi0mas2gfmj",
+      "title": "餐饮从业者真正想要的节日礼物：Onyx 咖啡日历、Chuck Taylor 厨房鞋与 Ivo Angel 陶瓷",
+      "summary": "Eater 咨询多位厨师与调酒师，整理出餐饮从业者真正想收到的礼物清单。芝加哥 Bar Bambi 店主 Katie Renshaw 每年自购 Onyx Coffee Advent Calendar，日历内装不同产区、烘焙度与处理法的单份咖啡豆，按烘焙排期保证冲煮当日处于最佳状态。",
+      "reason": null,
+      "source": "Eater",
+      "publishedAt": "2026-11-18T18:50:29.000Z",
+      "category": null,
+      "categoryLabel": null,
+      "tags": [
+        "其他"
+      ],
+      "score": 15,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/am4oxxch4dlbxjqi0mas2gfmj"
+    },
+    {
+      "id": "a6uwjp9ye52bh5e4vrj0bbyf6",
+      "title": "Roasting Partner 推出面向烘焙商的运营系统",
+      "summary": "Roasting Partner 于 10 月向外部咖啡烘焙企业开放，把生产、库存、销售、门店运营等日常数据整合进同一系统。订阅分三档，Basic 每月 $449、Pro 每月 $749，Enterprise 按需定制。软件可追踪生豆批次的位置、年份与数量，并纳入采购、合同、到岸成本和生豆市场数据，还支持 Mill City Roasters 机器的数据记录以及 Artisan 烘焙记录软件。",
+      "reason": "这款烘焙厂管理软件把生豆成本、批次追踪与合规记录串成一套系统，订阅价格与集成范围可供中小烘焙商评估。",
+      "source": "Daily Coffee News",
+      "publishedAt": "2026-11-18T12:08:31.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态",
+        "烘焙"
+      ],
+      "score": 55,
+      "selected": true,
+      "href": "http://60.205.251.199:3000/items/a6uwjp9ye52bh5e4vrj0bbyf6"
+    },
+    {
+      "id": "vs7tgpo33l34gjhnrm3frgvx6",
+      "title": "Fair Trade USA 上调咖啡最低收购价至新 Fairtrade 水平",
+      "summary": "Fair Trade USA 将水洗阿拉比卡最低价从 $1.40 上调至 $2/磅，适用于 2027 年 2 月 1 日及以后签署的合同。",
+      "reason": "Fair Trade USA 三年后转向提价，读者可对照其与 Fairtrade International 的价格差和生效时间。",
+      "source": "Daily Coffee News",
+      "publishedAt": "2026-11-18T14:41:43.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "价格/行情",
+        "行业动态"
+      ],
+      "score": 60,
+      "selected": true,
+      "href": "http://60.205.251.199:3000/items/vs7tgpo33l34gjhnrm3frgvx6"
+    },
+    {
+      "id": "hmpafz84tenq4dkqvxfjsdpj4",
+      "title": "FDA 撤销部分二氯甲烷用途，咖啡脱因禁令仍待审议",
+      "summary": "美国 FDA 于 11 月 9 日宣布撤销二氯甲烷在果蔬标记油墨和部分食用色素制造中的授权，2027 年 1 月 11 日生效，但未涉及咖啡脱因用途，该用途在现行法规下仍被允许。",
+      "reason": "FDA 撤销部分二氯甲烷用途却未触及咖啡脱因，读者可据此理解脱因监管的现状与分歧。",
+      "source": "Daily Coffee News",
+      "publishedAt": "2026-11-18T14:45:34.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态"
+      ],
+      "score": 58,
+      "selected": true,
+      "href": "http://60.205.251.199:3000/items/hmpafz84tenq4dkqvxfjsdpj4"
+    },
+    {
+      "id": "okyb94wo3q0dsbtttb4e1sq0w",
+      "title": "Cecafé 通报：巴西\"脏名单\"11月17日更新，咖啡行业无变化，38名咖啡生产者仍在列",
+      "summary": "巴西劳动和就业部监察秘书处于11月17日更新\"脏名单\"（Lista Suja），38名咖啡生产者仍在列，与11月13日上次更新相比无变化。这38名雇主共涉及424名处于类似奴役条件下工作的劳动者。Cecafé 按 CNAE 编码（含咖啡种植、生豆处理、烘焙研磨、速溶咖啡制造等）筛选出咖啡行业相关条目。",
+      "reason": null,
+      "source": "Cecafé",
+      "publishedAt": "2026-11-18T18:28:51.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态",
+        "巴西"
+      ],
+      "score": 40,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/okyb94wo3q0dsbtttb4e1sq0w"
+    },
+    {
+      "id": "be40d12liffe004tq9otlslz4",
+      "title": "Coffee Origins Decoded：理解塑造全球咖啡供应的七大产区",
+      "summary": "Coffee Trading Academy 推出自学在线课程 Coffee Origins Decoded，覆盖巴西、越南、哥伦比亚、印度尼西亚、洪都拉斯、埃塞俄比亚和乌干达七个产区，合计约占全球产量 80%。",
+      "reason": null,
+      "source": "Coffee Trading Academy",
+      "publishedAt": "2026-11-18T17:25:29.000Z",
+      "category": "learn",
+      "categoryLabel": "教程与观点",
+      "tags": [
+        "教程/实践",
+        "观点/访谈",
+        "巴西",
+        "哥伦比亚",
+        "埃塞俄比亚"
+      ],
+      "score": 22,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/be40d12liffe004tq9otlslz4"
+    },
+    {
+      "id": "fseh13b1dkd6ik5p2rdk6mayj",
+      "title": "Caffè Borbone 三季度营收降 4,7% 至 8220 万欧元，毛利率升 16%",
+      "summary": "Caffè Borbone 第三季度营收降至 8220 万欧元，同比下滑 4,7%，主因是异常高温导致专业渠道酒吧客流减少。同期毛利率上升 16,4% 至 3900 万欧元，受益于生豆采购价格有利、采购成本减少 960 万欧元。前九个月营收 2,716 亿欧元与去年基本持平，北美市场增长 50%。",
+      "reason": null,
+      "source": "Beverfood",
+      "publishedAt": "2026-11-18T16:37:13.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态",
+        "价格/行情"
+      ],
+      "score": 42,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/fseh13b1dkd6ik5p2rdk6mayj"
+    },
+    {
+      "id": "sze2ujr6fubedy8wjf8tdt28u",
+      "title": "能源成本与厄尔尼诺推高食品生产成本，美国杂货通胀预计加速上行",
+      "summary": "加州理工州立大学农业综合企业教授 Ricky Volpe 在 FMI 简报会上表示，柴油价格高企与强厄尔尼诺天气将扰乱供应链，推动美国食品杂货价格至少到 2027 年初以高于平均水平的速度上涨。他指出，棕榈油、大米、可可和咖啡等常见食品可能因该天气现象涨价。美国劳工统计局数据显示，10 月杂货通胀环比上涨 0.4%，为 4 月以来最快增速。",
+      "reason": null,
+      "source": "Food Dive 食品行业",
+      "publishedAt": "2026-11-18T14:21:00.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态",
+        "价格/行情"
+      ],
+      "score": 30,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/sze2ujr6fubedy8wjf8tdt28u"
+    },
+    {
+      "id": "nt5sy1asv6ahdaseb3gjoxsmu",
+      "title": "星巴克CEO：库存可用率创历史新高，日配覆盖北美近90%直营门店",
+      "summary": "星巴克CEO Brian Niccol在Q4财报电话会上称，库存可用率目前处于\"历史新高\"，日配已覆盖北美近90%的公司直营咖啡门店，并计划在未来6至12个月内达成补货目标。公司此前测试的AI与计算机视觉库存追踪试点在9个月后因员工认为不可靠而被放弃，转而采用单一流程提升库存一致性。星巴克还在测试需求预测、订货准确性和补货周期改进，以推动更高可用率、更少产品浪费。",
+      "reason": null,
+      "source": "Supply Chain Dive",
+      "publishedAt": "2026-11-18T15:38:15.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态",
+        "星巴克"
+      ],
+      "score": 38,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/nt5sy1asv6ahdaseb3gjoxsmu"
+    },
+    {
+      "id": "acc7mfw1g3etwtndwz9plpnk4",
+      "title": "Wonder 推出 Wonder Create：用 AI 让任何人开虚拟餐厅",
+      "summary": "Marc Lore 旗下 Wonder 推出 Wonder Create，让普通人把想法变成品牌化数字店面，自主设定利润率并从订单中获利，无需烹饪专业能力或租赁门店。",
+      "reason": null,
+      "source": "Nation's Restaurant News",
+      "publishedAt": "2026-11-18T15:07:20.000Z",
+      "category": null,
+      "categoryLabel": null,
+      "tags": [
+        "其他"
+      ],
+      "score": 12,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/acc7mfw1g3etwtndwz9plpnk4"
+    },
+    {
+      "id": "czvgfcakhr9t5632x2fzbk2gy",
+      "title": "波尔多不止有葡萄酒——6家值得造访的咖啡馆",
+      "summary": "波尔多除了葡萄酒，精品咖啡场景也已扎根，独立烘焙商、Espresso 吧与社区咖啡馆遍布全城。Cafe Piha 由 Pierre Guerin 于2017年创立，灵感来自新西兰奥克兰；L’Alchimiste 自2014年营业，是当地精品咖啡先驱；Blacklist Café 2014年在 Place Pey Berland 开业，提供 Chemex 等手冲选项。",
+      "reason": null,
+      "source": "Barista Magazine",
+      "publishedAt": "2026-11-18T15:00:00.000Z",
+      "category": "learn",
+      "categoryLabel": "教程与观点",
+      "tags": [
+        "教程/实践",
+        "观点/访谈",
+        "手冲器具",
+        "埃塞俄比亚",
+        "危地马拉"
+      ],
+      "score": 22,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/czvgfcakhr9t5632x2fzbk2gy"
+    },
+    {
+      "id": "minb3dosk3ninp00valtys60q",
+      "title": "Yum Brands 2027 食品趋势报告：Z 世代正在改写快餐规则",
+      "summary": "Yum Brands 2027 食品趋势报告指出，Z 世代正在重塑人们何时吃、为何吃以及吃什么。报告认为这一代人正以零食化的消费方式改写快餐行业的既有规则。",
+      "reason": null,
+      "source": "Nation's Restaurant News",
+      "publishedAt": "2026-11-18T12:37:57.000Z",
+      "category": null,
+      "categoryLabel": null,
+      "tags": [
+        "其他"
+      ],
+      "score": 15,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/minb3dosk3ninp00valtys60q"
+    },
+    {
+      "id": "xrn0h53qw4aw6n28ae8y935xw",
+      "title": "GTA VI 未发售，Vice City 虚构品牌先变成真实啤酒、咖啡和鸡尾酒",
+      "summary": "迈阿密多家酒吧与品牌抢在 GTA VI 发售前把游戏虚构品牌做成真实产品：Tripping Animals Brewing 的 Pißwasser、Patriot 和 No Mames Vice City（6%）三款啤酒标签已获美国联邦酒类监管机构批准，但 Rockstar 与酒厂均未宣布合作、销售也未确认。",
+      "reason": null,
+      "source": "Beverfood",
+      "publishedAt": "2026-11-18T14:11:09.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态",
+        "饮品研发",
+        "冷萃"
+      ],
+      "score": 36,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/xrn0h53qw4aw6n28ae8y935xw"
+    },
+    {
+      "id": "c2ep33si9e2wz4wq10y6obb56",
+      "title": "意大利自动售货（Vending）运营商竞争格局：IVS Group 与 Buonristoro Vending Group",
+      "summary": "意大利自动售货行业高度分散，CONFIDA 统计全国逾 3,700 家自动售货企业，但 Vending Magazine 最新研究显示前 100 家运营商约占 vending 与 OCS 市场 74.2%（2024 年数据）。",
+      "reason": null,
+      "source": "Beverfood",
+      "publishedAt": "2026-11-18T11:52:13.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态",
+        "Lavazza"
+      ],
+      "score": 20,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/c2ep33si9e2wz4wq10y6obb56"
+    },
+    {
+      "id": "weojjrgf07aql56zdyk4qbprz",
+      "title": "霸王茶姬把门店开进昆明菜市场，第二家CHAGEE imagine茶空间落地大观篆新农贸市场",
+      "summary": "霸王茶姬在云南昆明大观篆新农贸市场开出第二家CHAGEE imagine茶空间门店，目前试营业，预计11月20日正式开业。新店以菜场摊位形态呈现，菜单设四个系列，含云南油条、云南火腿风味司康等11款烘焙产品和滇红茶拿铁等12款饮品。该菜市场非节假日日均客流达5万人次，是霸王茶姬继阿那亚首店后非标店探索的延续。",
+      "reason": null,
+      "source": "壹览商业·茶咖观察",
+      "publishedAt": "2026-11-18T10:15:21.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态",
+        "饮品研发"
+      ],
+      "score": 40,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/weojjrgf07aql56zdyk4qbprz"
+    },
+    {
+      "id": "w5u50xwcpdysygd6ipgle3xhu",
+      "title": "中央气象台11月18日18时继续发布寒潮蓝色预警",
+      "summary": "中央气象台11月18日18时继续发布寒潮蓝色预警，预计11月18日20时至20日08时，黑龙江大部、吉林中东部、江苏南部、浙江、江西东部、福建大部、广西南部等地将降温6～8℃，黑龙江东南部、吉林东部、浙江南部、福建北部等部分地区降温8～10℃。11月20日早晨最低气温0°C线将南压至河南北部至苏皖北部一带。",
+      "reason": null,
+      "source": "界面新闻",
+      "publishedAt": "2026-11-18T10:13:35.000Z",
+      "category": null,
+      "categoryLabel": null,
+      "tags": [
+        "其他"
+      ],
+      "score": 2,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/w5u50xwcpdysygd6ipgle3xhu"
+    },
+    {
+      "id": "bau4pk8066ve5osv66fsy2pqw",
+      "title": "《2026年亚太经合组织工商领导人峰会深圳倡议》11月18日发布",
+      "summary": "《2026年亚太经合组织工商领导人峰会深圳倡议》于11月18日发布。该倡议在2026年亚太经合组织工商领导人峰会期间对外公布。",
+      "reason": null,
+      "source": "界面新闻",
+      "publishedAt": "2026-11-18T08:46:52.000Z",
+      "category": null,
+      "categoryLabel": null,
+      "tags": [
+        "其他"
+      ],
+      "score": 3,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/bau4pk8066ve5osv66fsy2pqw"
+    },
+    {
+      "id": "hj0ypq426cy17zu09evgm7hjc",
+      "title": "市场监管总局公布21起无条件批准经营者集中案件",
+      "summary": "市场监管总局公布2026年11月2日至8日无条件批准的21起经营者集中案件，涉及丰田汽车收购cellcentric GmbH & Co. KG股权、奥林公司与亨斯迈公司合并、黑石公司收购探索教育公司股权，以及斗山公司收购爱思开希得龙股份公司股权等。",
+      "reason": null,
+      "source": "界面新闻",
+      "publishedAt": "2026-11-18T08:32:52.000Z",
+      "category": null,
+      "categoryLabel": null,
+      "tags": [
+        "其他"
+      ],
+      "score": 8,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/hj0ypq426cy17zu09evgm7hjc"
+    },
+    {
+      "id": "ka4397e89c8if69hmrr4jc78z",
+      "title": "开花不齐与冰雹叠加，市场对2027年巴西咖啡产量担忧加剧",
+      "summary": "咖啡金融网消息，2027年巴西阿拉比卡咖啡将进入产量小年，不规则开花、果实难以结果以及冰雹损害进一步加剧了市场对明年产量潜力的担忧，但目前尚无法衡量这些因素的影响。",
+      "reason": null,
+      "source": "咖啡金融网",
+      "publishedAt": "2026-11-18T06:53:46.000Z",
+      "category": "green-bean",
+      "categoryLabel": "生豆与产区",
+      "tags": [
+        "生豆/产区",
+        "巴西",
+        "价格/行情"
+      ],
+      "score": 58,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/ka4397e89c8if69hmrr4jc78z"
+    },
+    {
+      "id": "szvy8kuo7hee7e0s37z7ezaj9",
+      "title": "荷兰合作银行预测中国咖啡市场到2030年将接近翻倍至728亿美元",
+      "summary": "荷兰合作银行预测，2025年中国咖啡市场规模约369亿美元，到2030年可能几乎翻倍至728亿美元。中国咖啡消费量从2021/22年度的492万袋增至2026/27年度的675万袋，增长约37%。2025年中国从埃塞俄比亚进口咖啡生豆7.28万吨、从巴西进口6.88万吨，对53个非洲国家的零关税政策预计将扩大非洲产豆在中国市场的影响力。",
+      "reason": "荷兰合作银行给出中国咖啡市场五年规模预测，并附消费量与进口来源数据，可作判断中国需求走向的参照。",
+      "source": "咖啡金融网",
+      "publishedAt": "2026-11-18T06:55:46.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态",
+        "价格/行情",
+        "埃塞俄比亚",
+        "巴西",
+        "ICO"
+      ],
+      "score": 60,
+      "selected": true,
+      "href": "http://60.205.251.199:3000/items/szvy8kuo7hee7e0s37z7ezaj9"
+    },
+    {
+      "id": "l0hs8xmdk06mhdzibjh6icb06",
+      "title": "越南咖啡价格稳定，新产季收获缓慢推进",
+      "summary": "越南国内罗布斯塔咖啡现货价格与上周基本持平，中部高原地区最新报价为83,200-83,800越南盾/公斤（约合3.24-3.26美元），上周为83,000-84,000越南盾/公斤。种植者已开始收获，但速度依然缓慢，咖啡供应有限，可能要到下个月才会有大量交易量进入市场。近期强降雨仅给咖啡产区带来小雨，未对收获造成影响。",
+      "reason": null,
+      "source": "咖啡金融网",
+      "publishedAt": "2026-11-18T06:59:49.000Z",
+      "category": "green-bean",
+      "categoryLabel": "生豆与产区",
+      "tags": [
+        "价格/行情"
+      ],
+      "score": 32,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/l0hs8xmdk06mhdzibjh6icb06"
+    },
+    {
+      "id": "lw00023lncian6wa6zby8x1c8",
+      "title": "Bad Ass Coffee of Hawaii 首席执行官 Scott Snyder 卸任，结束七年转型任期",
+      "summary": "Scott Snyder 已卸任 Bad Ass Coffee of Hawaii 首席执行官，并出售其在母公司 Royal Aloha Coffee Company 的持股，领导权交接于 10 月 15 日完成，属计划内继任安排。",
+      "reason": null,
+      "source": "Global Coffee Report",
+      "publishedAt": "2026-11-18T02:09:57.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态"
+      ],
+      "score": 28,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/lw00023lncian6wa6zby8x1c8"
+    },
+    {
+      "id": "qo55zb3v4eqzm3h4nlntp2xb9",
+      "title": "7 Brew 进军科威特，开启首次国际扩张",
+      "summary": "美国免下车咖啡连锁 7 Brew 将通过科威特餐饮运营商 Kout Food Group 特许经营进入科威特，首家门店预计 2026 年底在 Gulf Road 开业，这是其首次国际扩张。双方计划在科威特开发 100 家门店，引入双车道免下车模式。7 Brew 成立于 2017 年，目前在美国拥有超过 900 家门店，每日供应逾一百万杯饮品。",
+      "reason": null,
+      "source": "Global Coffee Report",
+      "publishedAt": "2026-11-18T02:10:38.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态"
+      ],
+      "score": 42,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/qo55zb3v4eqzm3h4nlntp2xb9"
+    },
+    {
+      "id": "f0g962txgrxbrqize51jgy5p9",
+      "title": "Thermoplan Black&White4 CTS 如何结合自动化与适应性",
+      "summary": "Thermoplan 的 Black&White4 CTS 通过 AirSteam 自动奶泡与 AutoSteam 手动打奶技术，利用实时加热数据判断奶缸中牛奶量并计算所需进气量，无需咖啡师技能即可稳定出品冷热奶泡。该机型每小时可制作多达 240 杯 Espresso 或 200 杯咖啡，据 Thermoplan 称相比传统设备可提速至多 34%，综合方案可降低总拥有成本至多 30%。",
+      "reason": null,
+      "source": "Global Coffee Report",
+      "publishedAt": "2026-11-18T02:49:20.000Z",
+      "category": "brewing-gear",
+      "categoryLabel": "冲煮与设备",
+      "tags": [
+        "新品发布",
+        "意式咖啡机",
+        "饮品研发"
+      ],
+      "score": 42,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/f0g962txgrxbrqize51jgy5p9"
+    },
+    {
+      "id": "dz7zajzx4pqyk10hmptfe06zl",
+      "title": "星巴克韩国连续第二个季度亏损，三季度营收下降16.2%",
+      "summary": "星巴克韩国运营方SCK Company在2026年第三季度录得营业亏损453亿韩元（约3400万美元），营收6790亿韩元（约5.1亿美元），同比下降16.2%，为连续第二个季度亏损。母公司E-Mart将销售疲弱归因于年度e-Frequency会员奖励活动暂停，该活动此前因“Tank Day”促销引发争议而中止。当季门店数仍增加34家至2219家，E-Mart称月度销售趋势正逐步改善。",
+      "reason": "星巴克韩国连续两个季度亏损，营收下滑与促销活动暂停、门店仍扩张形成对照，可观察品牌修复期的经营取舍。",
+      "source": "Global Coffee Report",
+      "publishedAt": "2026-11-18T03:04:48.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态",
+        "星巴克"
+      ],
+      "score": 58,
+      "selected": true,
+      "href": "http://60.205.251.199:3000/items/dz7zajzx4pqyk10hmptfe06zl"
+    },
+    {
+      "id": "qv56lya498i5mo7614p19gd2b",
+      "title": "星巴克中国推出云南布朗山特级普洱饮品系列",
+      "summary": "星巴克中国11月17日正式推出特级普洱饮品系列，以云南布朗山特级普洱为共同茶底，包含咸酪普洱拿铁、滇橄榄风味普洱拿铁和软酪玫瑰普洱茶三款。这是星巴克继2025年茶拿铁升级后进一步加码中国茶，延续拿铁与创意调饮思路而非传统纯茶。文章同时提到其10月22日起全国推行消费入座，并计划2027财年新增投入超3亿元用于服务人力与门店体验。",
+      "reason": "星巴克中国把云南布朗山普洱做成三款拿铁的共同茶底，读者可看到其非咖饮品本土化的具体路径。",
+      "source": "赢商网",
+      "publishedAt": "2026-11-18T00:00:00.000Z",
+      "category": "new-products",
+      "categoryLabel": "新品与研发",
+      "tags": [
+        "新品发布",
+        "饮品研发",
+        "云南",
+        "星巴克"
+      ],
+      "score": 58,
+      "selected": true,
+      "href": "http://60.205.251.199:3000/items/qv56lya498i5mo7614p19gd2b"
+    },
+    {
+      "id": "n9plt4c52ey6t1jqf4kbtbxzq",
+      "title": "林里距2027年5000店目标还差2974家，14个月需月均净增约212家",
+      "summary": "截至2026年10月底，LINLEE林里共有2026家门店，要在2027年底达到5000家，接下来14个月需净增2974家，门店环比增速需维持在6.67%。今年1至10月林里新增或恢复营业605家，同期关闭或暂停营业411家，10月门店环比增速已回落至0.25%。多位加盟商反映同品牌门店加密分流、淡季亏损，以及供货柠檬价格高于外部渠道、周边采购占实收比例偏高等问题。",
+      "reason": null,
+      "source": "壹览商业·茶咖观察",
+      "publishedAt": "2026-11-18T02:47:59.000Z",
+      "category": "industry",
+      "categoryLabel": "行业与市场",
+      "tags": [
+        "行业动态",
+        "观点/访谈"
+      ],
+      "score": 58,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/n9plt4c52ey6t1jqf4kbtbxzq"
+    },
+    {
+      "id": "psvg21fm6rbfa61ip7g7o5o77",
+      "title": "克莉丝汀创始人之子推出“CHRISBAUM年轮蛋糕”；Popeyes中国换帅、注册资本增至2.5亿美元",
+      "summary": "克莉丝汀创始人罗田安之子罗杰推出全新烘焙品牌“CHRISBAUM年轮蛋糕”，首店选址上海威海路733号，预计今年年底开业，主打年轮蛋糕和蛋挞。Popeyes中国法定代表人由李震变更为严一清，严一清出任新任中国首席执行官，公司注册资本由1亿美元增至2.5亿美元，到2026年底全国门店预计超过130家。",
+      "reason": null,
+      "source": "红餐网",
+      "publishedAt": "2026-11-18T01:35:23.000Z",
+      "category": null,
+      "categoryLabel": null,
+      "tags": [
+        "其他"
+      ],
+      "score": 18,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/psvg21fm6rbfa61ip7g7o5o77"
+    },
+    {
+      "id": "uio34flryui29dkk5dfrlq1oz",
+      "title": "2026商场营销新象：抽象大赛、风物市集与巨物营销崛起",
+      "summary": "2026年商场营销转向低成本高传播的“抽象大赛”，宁波环球银泰5月「偷吃泡饭大赛」以几万元成本撬动全网近5亿次曝光，8月「偷吃大赛2.0」现场参赛者达4200人。上海万象城「一厝山海」闽地风物市集带动假期营业额9530万元、客流48万人次，同比均增14.5%以上。上海苏河湾万象天地5.2米高“潦草小狗”雕塑被保留为常驻城市IP景观。",
+      "reason": null,
+      "source": "赢商网",
+      "publishedAt": "2026-11-18T00:00:00.000Z",
+      "category": null,
+      "categoryLabel": null,
+      "tags": [
+        "其他"
+      ],
+      "score": 12,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/uio34flryui29dkk5dfrlq1oz"
+    },
+    {
+      "id": "lsj9t3c461528h378w03xodx0",
+      "title": "宏瑞兴启动IPO辅导",
+      "summary": "江西省宏瑞兴科技股份有限公司于2026年11月17日在江西证监局办理辅导备案登记，拟首次公开发行股票并上市，辅导券商为兴业证券。员工持股平台吉安市普泰电子厂（有限合伙）持有公司7500万股股份，占总股本67.95%，为控股股东。",
+      "reason": null,
+      "source": "界面新闻",
+      "publishedAt": "2026-11-18T01:08:40.000Z",
+      "category": null,
+      "categoryLabel": null,
+      "tags": [
+        "其他"
+      ],
+      "score": 22,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/lsj9t3c461528h378w03xodx0"
+    },
+    {
+      "id": "itm1d8i0hju9lrqisai3pcweb",
+      "title": "中国贸促会副会长林红红出席秘鲁共和国总统午宴并致辞",
+      "summary": "11月17日，秘鲁共和国总统午宴在深圳举办，中国贸促会副会长林红红应邀出席并致辞。林红红表示，中秘建交55年来双方政治互信日益巩固、经贸合作亮点纷呈，中国贸促会愿以共同举办2027中国—拉美企业家高峰会为新起点，搭建更多高质量经贸平台。",
+      "reason": null,
+      "source": "界面新闻",
+      "publishedAt": "2026-11-17T23:58:40.000Z",
+      "category": null,
+      "categoryLabel": null,
+      "tags": [
+        "其他"
+      ],
+      "score": 1,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/itm1d8i0hju9lrqisai3pcweb"
+    },
+    {
+      "id": "zidvvx12n79vkd6mvmg10i13a",
+      "title": "百胜中国 CEO 屈翠容：中国市场能给全球企业上什么课",
+      "summary": "百胜中国 CEO 屈翠容以 KFC 中国近四十年发展至逾 14000 家门店为例，总结全球品牌在中国市场的三条经验。KCOFFEE 咖啡门店模块已扩展至 4000 多家，在不新开门店的情况下带来增量销售与利润；集团每年推出 500-600 款新品或升级产品。她强调创新与效率并重、耐心建设供应链与数字化等长期能力，以及员工优先于顾客和股东。",
+      "reason": null,
+      "source": "Fortune",
+      "publishedAt": "2026-11-17T23:00:00.000Z",
+      "category": null,
+      "categoryLabel": null,
+      "tags": [
+        "其他"
+      ],
+      "score": 22,
+      "selected": false,
+      "href": "http://60.205.251.199:3000/items/zidvvx12n79vkd6mvmg10i13a"
+    }
+  ]
+}
