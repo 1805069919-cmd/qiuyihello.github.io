@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import pourOver from '../assets/pour-over.jpg'
 import beans from '../assets/coffee-beans.jpg'
 import NumberMark from '../components/NumberMark'
-import { pageFrame } from '../components/Layout'
+import { pageFrame, pageTitle } from '../components/Layout'
 import { articleNumber, formatWhen, kawenMeta, readingOrder, type KawenArticle } from '../data/kawen'
 
 const ordered = readingOrder()
@@ -15,8 +15,8 @@ export default function Home() {
   return (
     <main className={pageFrame}>
       <header className="max-w-5xl">
-        <h1 className="text-[52px] font-black leading-none tracking-tight sm:text-[64px] lg:text-[72px]">咖闻</h1>
-        <p className="mt-4 text-[16px] leading-relaxed sm:text-[17px]">
+        <h1 className={pageTitle}>咖闻</h1>
+        <p className="mt-4 text-[16px] font-normal leading-[1.9] tracking-[0.03em]">
           把分散的咖啡资讯，整理成清晰的阅读。
         </p>
         <p className="mt-7 text-[13px] leading-none text-muted">阅读排版 · 咖闻条目</p>
@@ -33,8 +33,10 @@ export default function Home() {
               alt="为本页制作的手冲咖啡静物，不是新闻配图"
               className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
             />
-            <div className="relative max-w-[16em] p-6 sm:p-8">
-              <h2 className="text-balance text-[26px] font-bold leading-snug sm:text-[30px]">{lead.title}</h2>
+            <div className="relative w-full max-w-[420px] p-6 sm:p-8">
+              <h2 className="text-[22px] font-normal leading-[1.65] tracking-[0.06em]">
+                <HeroTitle title={lead.title} />
+              </h2>
               <NumberMark value="01" />
             </div>
           </Link>
@@ -48,7 +50,7 @@ export default function Home() {
             >
               <img src={beans} alt="为本页制作的咖啡豆静物，不是新闻配图" className="aspect-square w-full object-cover" />
               <div className="min-w-0">
-                <h2 className="text-balance text-[17px] font-bold leading-[1.45] sm:text-[19px]">{origin.title}</h2>
+                <h2 className="text-[16px] font-normal leading-[1.65] tracking-[0.04em]">{origin.title}</h2>
                 <NumberMark value="02" />
               </div>
             </Link>
@@ -56,7 +58,7 @@ export default function Home() {
 
           {note && (
             <Link to={`/read/${note.id}`} className="flex flex-1 flex-col justify-start py-7 hover:opacity-75 sm:py-8">
-              <h2 className="max-w-[12em] text-balance text-[20px] font-bold leading-snug sm:text-[22px]">{note.title}</h2>
+              <h2 className="text-[17px] font-normal leading-[1.65] tracking-[0.05em]">{note.title}</h2>
               <NumberMark value="03" />
             </Link>
           )}
@@ -91,11 +93,25 @@ export default function Home() {
   )
 }
 
+function HeroTitle({ title }: { title: string }) {
+  const breakAfter = '葡萄酒——'
+  const index = title.indexOf(breakAfter)
+  if (index === -1) return title
+  const cut = index + breakAfter.length
+  return (
+    <>
+      {title.slice(0, cut)}
+      <br />
+      {title.slice(cut)}
+    </>
+  )
+}
+
 function StoryRow({ item }: { item: KawenArticle }) {
   return (
     <Link to={`/read/${item.id}`} className="block py-5 hover:opacity-70">
       <div className="text-[13px] leading-none tracking-[0.08em] text-accent">{articleNumber(item.id)}</div>
-      <h3 className="mt-3 text-balance text-[20px] font-bold leading-snug">{item.title}</h3>
+      <h3 className="mt-3 text-[16px] font-normal leading-[1.65] tracking-[0.04em]">{item.title}</h3>
       <p className="mt-2 text-[13px] text-muted">
         {item.source} · {formatWhen(item.publishedAt)}
       </p>

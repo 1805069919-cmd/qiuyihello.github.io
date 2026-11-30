@@ -15,8 +15,8 @@ export default function Article() {
   if (!article) {
     return (
       <main className={`${pageFrame} max-w-3xl`}>
-        <h1 className="text-[40px] font-black leading-none">没有这条</h1>
-        <p className="mt-6 text-[16px] leading-relaxed">
+        <h1 className="text-[28px] font-normal leading-[1.65] tracking-[0.04em] sm:text-[32px]">没有这条</h1>
+        <p className="mt-6 text-[16px] font-normal leading-[1.9] tracking-[0.03em]">
           这页保存的是 2026年11月29日从咖闻抓到的一页条目，这条不在里面。
         </p>
         <Link to="/" className="mt-8 inline-block underline underline-offset-[6px]">
@@ -31,12 +31,12 @@ export default function Article() {
       <Link to="/" className="text-[13px] text-muted underline underline-offset-4 hover:opacity-60">
         咖闻
       </Link>
-      <h1 className="mt-6 text-[34px] font-black leading-tight tracking-tight sm:text-[44px]">{article.title}</h1>
+      <h1 className="mt-6 text-[22px] font-normal leading-[1.65] tracking-[0.04em] sm:text-[28px]">{article.title}</h1>
       <NumberMark value={articleNumber(article.id)} />
       <Meta article={article} />
-      <p className="mt-8 text-[17px] leading-8">{article.summary}</p>
+      <p className="mt-8 text-[16px] font-normal leading-[1.9] tracking-[0.03em]">{article.summary}</p>
       {article.reason && (
-        <p className="mt-6 border-t border-ink/15 pt-6 text-[16px] leading-8">
+        <p className="mt-6 border-t border-ink/15 pt-6 text-[16px] font-normal leading-[1.9] tracking-[0.03em]">
           <span className="text-muted">推荐理由 · </span>
           {article.reason}
         </p>
@@ -46,7 +46,7 @@ export default function Article() {
       </p>
       <a
         href={article.href}
-        className="mt-4 inline-block text-[15px] font-medium underline underline-offset-[6px] hover:opacity-60"
+        className="mt-4 inline-block text-[15px] font-normal underline underline-offset-[6px] hover:opacity-60"
       >
         在咖闻打开
       </a>

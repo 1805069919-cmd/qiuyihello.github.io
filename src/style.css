@@ -1,11 +1,19 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "MiSans";
+  src: url("../fonts/MiSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme {
   --color-ink: #4a2c1a;
   --color-muted: #6b5344;
   --color-paper: #f6f5f2;
   --color-accent: #f26b18;
-  --font-sans: "Noto Sans SC", "Inter", "WenQuanYi Micro Hei", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-sans: "MiSans", system-ui, sans-serif;
 }
 
 html,
@@ -16,6 +24,8 @@ body,
   background: #f6f5f2;
   color: #4a2c1a;
   font-family: var(--font-sans);
+  font-weight: 400;
+  font-synthesis: none;
 }
 
 body {
