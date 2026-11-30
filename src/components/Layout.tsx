@@ -71,7 +71,7 @@ export default function Layout({ children }: { children: ReactNode }) {
           <div className="my-5 h-px bg-ink/20" />
           <Link to="/" className="block">
             <div className="text-lg font-bold leading-none">01 咖闻</div>
-            <div className="mt-2 text-sm">个人项目</div>
+            <div className="mt-2 text-sm text-muted">个人项目</div>
           </Link>
         </div>
       )}
@@ -81,10 +81,10 @@ export default function Layout({ children }: { children: ReactNode }) {
           <Link to="/" className="block text-[40px] font-bold leading-none tracking-tight">
             秋怡
           </Link>
-          <p className="mt-4 text-[11px] font-medium uppercase leading-none tracking-[0.16em]">
+          <p className="mt-4 text-[11px] font-medium uppercase leading-none tracking-[0.16em] text-muted">
             AI PRODUCT PORTFOLIO
           </p>
-          <p className="mt-2 text-[13px] leading-none">AI 产品作品集</p>
+          <p className="mt-2 text-[13px] leading-none text-muted">AI 产品作品集</p>
         </div>
 
         <nav className="mt-14 flex items-center gap-6 text-[15px]">
@@ -98,7 +98,7 @@ export default function Layout({ children }: { children: ReactNode }) {
 
         <Link to="/" className="mt-8 block">
           <div className="text-[18px] font-bold leading-none">01 咖闻</div>
-          <div className="mt-2 text-[13px] leading-none">个人项目</div>
+          <div className="mt-2 text-[13px] leading-none text-muted">个人项目</div>
         </Link>
 
         <p className="mt-auto text-[12px] leading-none">黄秋怡</p>

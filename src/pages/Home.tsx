@@ -19,7 +19,7 @@ export default function Home() {
         <p className="mt-4 text-[16px] leading-relaxed sm:text-[17px]">
           把分散的咖啡资讯，整理成清晰的阅读。
         </p>
-        <p className="mt-7 text-[13px] leading-none text-ink/70">阅读排版 · 咖闻条目</p>
+        <p className="mt-7 text-[13px] leading-none text-muted">阅读排版 · 咖闻条目</p>
       </header>
 
       <section className="mt-8 grid items-stretch gap-8 lg:mt-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(300px,0.96fr)] lg:gap-11">
@@ -65,7 +65,7 @@ export default function Home() {
       </section>
 
       <section className="mt-14 max-w-3xl lg:mt-16">
-        <h2 className="text-[13px] text-ink/70">更多条目</h2>
+        <h2 className="text-[13px] text-muted">更多条目</h2>
         <ol className="mt-2">
           {rest.map((item) => (
             <li key={item.id} className="border-t border-ink/15">
@@ -76,7 +76,7 @@ export default function Home() {
         </ol>
       </section>
 
-      <footer className="mt-10 max-w-3xl text-[13px] leading-relaxed text-ink/65">
+      <footer className="mt-10 max-w-3xl text-[13px] leading-relaxed">
         <p>
           以上标题、摘要与时间来自咖闻正在运行的列表
           {' '}
@@ -96,7 +96,7 @@ function StoryRow({ item }: { item: KawenArticle }) {
     <Link to={`/read/${item.id}`} className="block py-5 hover:opacity-70">
       <div className="text-[13px] leading-none tracking-[0.08em] text-accent">{articleNumber(item.id)}</div>
       <h3 className="mt-3 text-balance text-[20px] font-bold leading-snug">{item.title}</h3>
-      <p className="mt-2 text-[13px] text-ink/65">
+      <p className="mt-2 text-[13px] text-muted">
         {item.source} · {formatWhen(item.publishedAt)}
       </p>
     </Link>

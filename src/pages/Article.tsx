@@ -28,7 +28,7 @@ export default function Article() {
 
   return (
     <main className={`${pageFrame} max-w-3xl`}>
-      <Link to="/" className="text-[13px] text-ink/70 underline underline-offset-4 hover:opacity-60">
+      <Link to="/" className="text-[13px] text-muted underline underline-offset-4 hover:opacity-60">
         咖闻
       </Link>
       <h1 className="mt-6 text-[34px] font-black leading-tight tracking-tight sm:text-[44px]">{article.title}</h1>
@@ -37,11 +37,11 @@ export default function Article() {
       <p className="mt-8 text-[17px] leading-8">{article.summary}</p>
       {article.reason && (
         <p className="mt-6 border-t border-ink/15 pt-6 text-[16px] leading-8">
-          <span className="text-ink/60">推荐理由 · </span>
+          <span className="text-muted">推荐理由 · </span>
           {article.reason}
         </p>
       )}
-      <p className="mt-10 text-[14px] leading-relaxed text-ink/70">
+      <p className="mt-10 text-[14px] leading-relaxed text-muted">
         这条来自咖闻。摘要和评分是项目里的原文，不是本页另写的结论。
       </p>
       <a
@@ -64,7 +64,7 @@ function Meta({ article }: { article: KawenArticle }) {
   ].filter(Boolean)
 
   return (
-    <p className="mt-6 text-[14px] leading-relaxed text-ink/70">
+    <p className="mt-6 text-[14px] leading-relaxed text-muted">
       {bits.join(' · ')}
       {article.tags.length > 0 && (
         <span className="mt-2 block">{article.tags.map((tag) => `#${tag}`).join('  ')}</span>

@@ -15,7 +15,7 @@ export default function About() {
       <div className="mt-12 border-t border-ink/20 pt-8">
         <p className="text-[13px] tracking-[0.08em] text-accent">01</p>
         <h2 className="mt-3 text-[28px] font-bold leading-none">咖闻</h2>
-        <p className="mt-2 text-[14px]">个人项目</p>
+        <p className="mt-2 text-[14px] text-muted">个人项目</p>
         <p className="mt-5 max-w-xl text-[16px] leading-relaxed">
           把分散的咖啡资讯，整理成清晰的阅读。作品页上的标题、来源和时间，来自这个项目正在运行的列表，按接口原文保留。
         </p>

@@ -17,7 +17,7 @@ export default function Contact() {
       </a>
       <div className="max-w-xl border-t border-ink/20" />
 
-      <p className="mt-8 max-w-xl text-[15px] leading-relaxed text-ink/75">邮箱还没确认，先不放在这里。</p>
+      <p className="mt-8 max-w-xl text-[15px] leading-relaxed text-muted">邮箱还没确认，先不放在这里。</p>
     </main>
   )
 }
